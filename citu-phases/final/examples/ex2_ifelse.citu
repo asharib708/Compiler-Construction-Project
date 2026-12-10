@@ -1,0 +1,8 @@
+// Example 2: if / else
+int32 x;
+x medalo 15;
+agar (x > 10) shuro
+    likho(x);
+khatam
+magar
+    likho(0);

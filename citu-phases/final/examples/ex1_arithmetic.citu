@@ -1,0 +1,9 @@
+// Example 1: declaration, assignment, arithmetic, comparison, print
+int32 a;
+int32 b;
+int32 x;
+a medalo 4;
+b medalo 3;
+x medalo a + 5 * b;
+likho(x);
+x > 10;

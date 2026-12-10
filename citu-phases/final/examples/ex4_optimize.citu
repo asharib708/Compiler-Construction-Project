@@ -1,0 +1,14 @@
+// Example 4: shows the optimizer
+int32 x;
+int32 y;
+x medalo 2 * 3 + 4;        // folded to 10
+y medalo x * 1 + 0;        // simplified to: y medalo x
+agar (5 > 3) shuro         // always true -> test and else-branch removed
+    likho(x + y);
+khatam
+magar
+    likho(0);
+jabtak (0) shuro           // never runs -> removed
+    likho(999);
+khatam
+likho(y * 0 + 7);          // folded to 7

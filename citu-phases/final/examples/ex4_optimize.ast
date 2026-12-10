@@ -1,0 +1,38 @@
+Program
+  VarDecl (x)
+  VarDecl (y)
+  Assign (x)
+    BinOp (+)
+      BinOp (*)
+        Number (2)
+        Number (3)
+      Number (4)
+  Assign (y)
+    BinOp (+)
+      BinOp (*)
+        Var (x)
+        Number (1)
+      Number (0)
+  If
+    BinOp (>)
+      Number (5)
+      Number (3)
+    Then
+      Print
+        BinOp (+)
+          Var (x)
+          Var (y)
+    Else
+      Print
+        Number (0)
+  While
+    Number (0)
+    Body
+      Print
+        Number (999)
+  Print
+    BinOp (+)
+      BinOp (*)
+        Var (y)
+        Number (0)
+      Number (7)

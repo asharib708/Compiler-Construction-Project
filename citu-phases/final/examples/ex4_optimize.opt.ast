@@ -1,0 +1,13 @@
+Program
+  VarDecl (x)
+  VarDecl (y)
+  Assign (x)
+    Number (10)
+  Assign (y)
+    Var (x)
+  Print
+    BinOp (+)
+      Var (x)
+      Var (y)
+  Print
+    Number (7)

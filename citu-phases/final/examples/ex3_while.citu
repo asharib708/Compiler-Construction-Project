@@ -1,0 +1,13 @@
+// Example 3: while loop with nested if/else - countdown
+int32 n;
+n medalo 5;
+jabtak (n > 0) shuro
+    likho(n);
+    agar (n == 3) shuro
+        likho(100);
+    khatam
+    magar shuro
+        likho(0);
+    khatam
+    n medalo n - 1;
+khatam

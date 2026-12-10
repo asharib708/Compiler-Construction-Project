@@ -1,0 +1,6 @@
+// Semantic errors on purpose
+int32 x;
+int32 x;          // redeclared
+y medalo 5;       // y not declared
+x medalo 10 / 0;  // division by zero
+likho(z);         // z not declared

@@ -1,4 +1,4 @@
-# C-itu Compiler
+# C2itu Compiler
 
 Phases: 1 docs · 2 lexer+parser · 3 semantic analyzer · 4.1 code gen (1-to-1) · 4.2 optimized code gen · UI
 

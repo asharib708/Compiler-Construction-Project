@@ -1,4 +1,4 @@
-# Citu Compiler – Phase 1 Document
+# Citu Compiler – Phase 1 & 2 Document
 
 ## 1. Example Programs
 See `examples/`:
